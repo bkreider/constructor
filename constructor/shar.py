@@ -141,7 +141,7 @@ def create(info, verbose=False):
         ):
             pre_t.add(join(tmp_dir, rel_path), rel_path)
 
-    for key in "pre_install", "post_install":
+    for key in "pre_install", "post_install", "shared_install":
         if key in info:
             pre_t.add(
                 info[key],
